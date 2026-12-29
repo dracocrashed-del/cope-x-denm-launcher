@@ -1,7 +1,12 @@
 {
-  "version": "1.3.0",
+  "version": "1.4.1",
   "file": "COPE-X-DENM-Launcher.exe",
-  "sha256": "98ef775d3d83a7b03f27948770fcea1a6733a629bbd8dc155ba274b25d4464f7",
-  "notes": ["Showcase page for your guns", "Updates come through the launcher", "Discord status"],
-  "discord": ""
+  "sha256": "0cc668149887b03517988dc7507a870a50c5b00845c2c74662fae8ac612a6f3e",
+  "notes": [
+    "Nine COPE X DENM picture themes",
+    "All tools in one Tools tab",
+    "Music files start faster than YouTube",
+    "Pictures and backgrounds are locked to the built-in ones"
+  ],
+  "discord": "1587515647733010647"
 }
