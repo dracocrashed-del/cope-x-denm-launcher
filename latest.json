@@ -1,12 +1,11 @@
 {
-  "version": "1.8.0",
+  "version": "1.9.0",
   "file": "COPE-X-DENM-Launcher.exe",
-  "sha256": "6b24b6167cbf3fbf0e6a4996b35a7cbd65e0d99a216708fa27953b647f911856",
+  "sha256": "c1b1a1e00a4699817fef1ea7520840b1b4f4b78885a7b592c9fe16b1b507502e",
   "notes": [
-    "Weapon Creator is cleaner and easier to follow",
-    "Drag where an effect starts and ends on the gun, and set its thickness and size",
-    "Every fire mode sets its own fire rate, and the preview recoil matches your settings",
-    "Walk, sprint, turn, aim, reload and fire from a bar under the gun, with quieter shots"
+    "Weapon Creator: new Dissolve morph, the weapon breaks into glowing dust and comes back as the next one",
+    "7 new effects: fire, energy beam, slash, orbs, wind spiral, magic ring and shot burst",
+    "Effects now follow the blade on melee weapons, with a Swing button to test them"
   ],
   "discord": "1587515647733010647"
 }
