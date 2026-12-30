@@ -1,12 +1,10 @@
 {
-  "version": "1.4.1",
+  "version": "1.5.0",
   "file": "COPE-X-DENM-Launcher.exe",
-  "sha256": "0cc668149887b03517988dc7507a870a50c5b00845c2c74662fae8ac612a6f3e",
+  "sha256": "e722b5bdd4c44f92b00fae00b10cab7f6a651ec8b5401076d924ddfa436ee5ad",
   "notes": [
-    "Nine COPE X DENM picture themes",
-    "All tools in one Tools tab",
-    "Music files start faster than YouTube",
-    "Pictures and backgrounds are locked to the built-in ones"
+    "Log in with Discord to open the tools you bought",
+    "Gun Stripper is locked to the DENM buyer role"
   ],
   "discord": "1587515647733010647"
 }
