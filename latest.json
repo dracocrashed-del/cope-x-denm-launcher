@@ -1,11 +1,11 @@
 {
-  "version": "1.6.0",
+  "version": "1.7.1",
   "file": "COPE-X-DENM-Launcher.exe",
-  "sha256": "ea45ce9dcb5478ac5669f05240b3bac602c011ec847478658354473b7464635e",
+  "sha256": "5eeb5233f72a483403bee369520b3e0394647454a5776fd13e50870f5a2c06dd",
   "notes": [
-    "New Gun Stripper look that follows your launcher theme",
-    "Pictures of every gun in the pack",
-    "Before and after slider"
+    "New tool: Weapon Creator, next to Gun Stripper",
+    "Turn a 3D model into a FiveM gun with skins, effects and stats",
+    "Needs GTA V on your PC and the DENM role"
   ],
   "discord": "1587515647733010647"
 }
