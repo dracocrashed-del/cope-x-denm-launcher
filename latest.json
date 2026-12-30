@@ -1,11 +1,12 @@
 {
-  "version": "1.7.1",
+  "version": "1.8.0",
   "file": "COPE-X-DENM-Launcher.exe",
-  "sha256": "5eeb5233f72a483403bee369520b3e0394647454a5776fd13e50870f5a2c06dd",
+  "sha256": "6b24b6167cbf3fbf0e6a4996b35a7cbd65e0d99a216708fa27953b647f911856",
   "notes": [
-    "New tool: Weapon Creator, next to Gun Stripper",
-    "Turn a 3D model into a FiveM gun with skins, effects and stats",
-    "Needs GTA V on your PC and the DENM role"
+    "Weapon Creator is cleaner and easier to follow",
+    "Drag where an effect starts and ends on the gun, and set its thickness and size",
+    "Every fire mode sets its own fire rate, and the preview recoil matches your settings",
+    "Walk, sprint, turn, aim, reload and fire from a bar under the gun, with quieter shots"
   ],
   "discord": "1587515647733010647"
 }
