@@ -1,18 +1,18 @@
 {
-  "version": "1.10.0",
+  "version": "1.11.0",
   "file": "COPE-X-DENM-Launcher.exe",
-  "sha256": "0de51614b97a7ffd575499486ddccb3d0169c1305c0894486e90195bd2e191ec",
+  "sha256": "ae2256e294bda29a82fcfcbe2856077a682f847a207a9ab83d2ab2a9b056606a",
   "discord": "1587515647733010647",
   "feed": "",
   "notes": [
-    "New window: rounded with a clear rim, no more black bar",
-    "Opens with the logo right away, and tools open without the black flash",
-    "Lighter on your PC: the glass and the snow cost far less",
-    "Your Discord picture, name and role are at the top right",
-    "New music player in the COPE X DENM style",
-    "Weapon Creator Update 18: 40 new camos and 21 that move",
-    "Effects: pick when each one shows (always, shooting, aiming, moving, sprinting, idle, reloading), with real pictures to choose from",
-    "Updates are signed now, so nobody else can send you a fake one"
+    "Have the role but tools stay locked? The launcher now tells you why, checks again by itself, and has a Copy my details button",
+    "Music for everyone: 12 songs play through YouTube when you download from GitHub",
+    "Home shows one Tools card that opens the Tools page",
+    "Only the owners can add, rename or remove tools",
+    "Pick any color: hex code, color field, hue bar and the colors you used last",
+    "Weapon Creator Update 19: painting is much smoother",
+    "Morph guns now point the right way, with a button to turn one around",
+    "Morph page: the buttons no longer run off the side"
   ],
-  "sig": "t/mmPBQ1YmiuPyFsMyLEwuw6uwjIIcwkysPyy7kiSOLLj2K77AcCCOGW+DEPzMT2OSKg6mIBhnD1/91m8BTIrBusWN9mDFGUMtcamLVoBEF2ZoQW2dfrn35LvBd+ASQMV09QykdiIDPk8YTff1/9WHO1wYLelz53KPjcrdDA4OOm5QAPcylSVII2xmfPy4gCvtpmp4ow8jJ3D7/b/tN9jaT2uo0vAPLgzTDJJBiVUfK1CTRVcmY9zCVMqslrbevhQTxWkUQBLS9X/dsIIQRjjKFBr38J5ACUBn1U9Ha7P4eHK2sChkXLh3xBUhDy05g6pSaovWMwwHNhsxhQd+ocVQ=="
+  "sig": "mHYKtDv+l0OCvk3dnNprfni9GvclLW21iEy3dldQLy3x0C53RbqJKuyMPdakZtQ4QGknyzd5ed6A7FaKUuXZfLW6s9BiQBxh/Oe/xZuyCl4ZOllZKRLpACuFJWFxUIF8Xg4TlXhUiW1P/i5vobtKImBHkk6CM7+DC2Evq13ZqTXKtswDsfcLi2fXPUU2tWTbRsFC0qBPXHCwpV5GSycVPu0oZR812Auon3PZhlNiSAkpVBH9tF4gswgYGmr8jbfKX7YGpVMDY/4SCIel1B0FV6PqZGmYfyBOjbR7LHJkfsoOJ98Y5GcW0Kl/QZclTO8qi+0MZNuHH6LlycMnh/Fdeg=="
 }
