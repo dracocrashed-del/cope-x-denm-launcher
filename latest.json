@@ -1,15 +1,18 @@
 {
-  "version": "1.12.0",
+  "version": "1.13.0",
   "file": "COPE-X-DENM-Launcher.exe",
-  "sha256": "fe8b011bd71a38c04b1e83641a6d825e747b50bc19faa2f0a2d2a3d6ae1ff425",
+  "sha256": "93a0fb3e866a576523d27fcc301a3a61d4d116d89a944fe17300d0f386087ed1",
   "discord": "1587515647733010647",
   "feed": "",
   "notes": [
-    "New tool: Weapon Pack Maker. It is out of Weapon Creator now, with pictures of all your guns to tick",
-    "Fixed: making a pack could stop with an error",
-    "Two guns made from the same file can go in one pack now",
-    "New roles: Weapon Tool Kit, Weapon Tool Kit + and Exclusive Tool",
-    "Weapon Creator Update 20: open your saved guns right from the start screen"
+    "New tool: Server Doctor. Drop a pack in and it says in plain words what is wrong, and fixes the simple mistakes for you",
+    "Every tool keeps your work now, with older versions, Back to original and Delete",
+    "Weapon Creator Update 21: opens right in the editor, Undo for everything, stats templates, shorter pages and a new Effects page that shows effects on your own gun",
+    "9 new floating pictures, 8 ready-made effect looks, groups, search and favorites",
+    "Share and sell: promo pictures, before to after clips, style codes, and one look on many guns",
+    "Weapon Pack Maker: guns and melees in one pack, add finished guns, save your packs, picture of the whole pack",
+    "Gun Stripper: new look, saved packs, and one click opens a gun in Weapon Creator",
+    "Launcher: log in from Home, Get access button, What’s new, Report a problem, quick tours, and the brightness slider is fixed"
   ],
-  "sig": "DVmDlmzDaWrJIYC4IPic3tm1mXVaU1QJYxQesaxCpTJE/dzHT3MzlgZ0qX5YApcKVNS9uSorvNVkbaMp/2fnEf2CWcYJU4YDb6tHa686qmuWrWa3Me8unAo8nxbSSJvlVAgHTkKHpOJxPXVFmblKwzlpBLkRmuUHuQrR7PJwY2YVoySTWk/hqCsuWxgVwNA3T8HAnp6SUcnH+p2ScS0tVew+B3ZEiIP73AgXtxp82flMaMfpfg0OfdGJwZ364YixXYt1eXLClQJfUJfuPada5NWDLeB65T1r4t7yvLAD3/cnR4tT5zKv9+kWPyV/dmgG8ptAPegBVYTVfxq9uyA+Bg=="
+  "sig": "Xc9X57hu+U0V0BuBCzi9rQnrVN9ClfjVNIFZhsVSGcrj3jenejozlYT5QEDgi3buDeqnRWQQonFTdUKBt4TRx7cxJnq+m6JTS2Skpq4ESW0QdvSkgU4V36JdRintDhuy/JDnhEQ9C24qkK8cCuIdI8XYJcPdN0EK3kO49TX20vXs2ruyJfkZ6/AjrVCPkRRAagUKI3cADyxtJhrPoxL6DwBMV7cfy23dGqe7fbAokE7FBWn3X+LWBzBDwq0jIEwtUlw+2+/hEO824f7f7vHLdEtvGIEjPZQxXxfY1JM3puDGbueU4buLTif689QgxmuQtvPmoX5H2gIlwIV63lzJYg=="
 }
