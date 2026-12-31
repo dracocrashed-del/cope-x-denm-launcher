@@ -1,18 +1,17 @@
 {
-  "version": "1.14.0",
+  "version": "1.15.0",
   "file": "COPE-X-DENM-Launcher.exe",
-  "sha256": "c39725a187435c259a3a1a0dea1ba4b76193393bfbbbebe26dc73922a3f2afb7",
+  "sha256": "5925c42d24baea1d4291f7eb371dd76baf84a805965d4d88abe0421bbec04728",
   "discord": "1587515647733010647",
   "feed": "",
   "notes": [
-    "Server Doctor is now File Doctor: it fixes AND optimizes gun packs, with the size before and after. It checks scripts too, and works best with gun packs",
-    "Weapon Pack Maker is now Weapon Pack Creator",
-    "Weapon Creator Update 22: fire, smoke, lightning, muzzle flash, orbs and rings look real now, with a Realistic or Stylized switch",
-    "New effects: slime and lava drip, petals and ash, water, and glowing shell casings, plus the looks Molten, Rose and Ocean",
-    "Click a part of the gun and the effect fits itself to it. The Arrows button moves anything you placed in tiny steps",
-    "Morph: glow, stickers, paint, effects and materials on every gun of the morph, not just the first",
-    "A lag check shows how heavy your effects are for a server",
-    "The whole launcher was scanned, fixed and sped up"
+    "A whole new look for all four tools, in the colors and background of your launcher",
+    "Weapon Creator Update 23: your gun is big in the middle with its name behind it, all pages are in one bar at the bottom",
+    "Click any part of the gun and its camo, color, effect, sticker, text and glow open right there",
+    "Gun Stripper: pull the slider to see the gun with its skin and clean at the same time",
+    "Weapon Pack Creator: your pack is a wall of guns. Click a gun and it hangs there, and Undo takes a step back",
+    "File Doctor: the result in big letters, with a picture of a gun from the pack and what was made better",
+    "Everything the tools could do before is still there"
   ],
-  "sig": "Zb/Zbyppz3joOUfyT6tSG+1U/5lsWBpAVNHyRrluKRVYxlJXlVzHhmEZ9KXxsko8eSUa6aniBxtWmXrEYTlvLxjy+bcuwT4U2MjdhWLuyNgx73kb8x+yBrrNyHMhD9OAjTV9NxSd/398co9Lzpn31iq30O3/0RI4bCUlKmqH2VPjT+a183FibtBR9tsw8oIYoCh7oyRIjtd/WzMADs66DUMAQWrqKdRo3kAhX0eglT3iJ6VucKctyBPSJq8oFRwPYGk7m7StmwG2iEZ4OSTiM48DDXgQRmlAvu+EJNvAmCJUQ1C7L/PaTL/KQ5D0IkVjRUE1n6YDgRws/NrhMhVldg=="
+  "sig": "oZAWl0HCa86n9GNITvw96jQTPIdb/AJPHS8Azf4VMXNVvbghZXBNOup9/aDbMa/HraODLXNZUUkmBoDKdciKkKJfh8iRj4On11XREGK2gBgpkDIBPnixJSQ4nVvH+KALlEz5I4/QfbHeezm4IVtWU1pJ7/isjZ1p0W/AFAcEoShJgS0YOQ28rqydDHz5lizthqzQWhuJZ2Cf0FbfdcsivqJFYHubMmewJtSNSU6qFjgLR4CbL09ULIY9MFBzDhn7ySzX0XtncIfcyi/flp5VunNKP+EySD7NJMh/V/J0j1JsT8r9jSN6TT3AWAuBlfvuF6aLsycJfYV+4e3UZ2vAPQ=="
 }
