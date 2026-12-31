@@ -1,18 +1,15 @@
 {
-  "version": "1.11.0",
+  "version": "1.12.0",
   "file": "COPE-X-DENM-Launcher.exe",
-  "sha256": "ae2256e294bda29a82fcfcbe2856077a682f847a207a9ab83d2ab2a9b056606a",
+  "sha256": "fe8b011bd71a38c04b1e83641a6d825e747b50bc19faa2f0a2d2a3d6ae1ff425",
   "discord": "1587515647733010647",
   "feed": "",
   "notes": [
-    "Have the role but tools stay locked? The launcher now tells you why, checks again by itself, and has a Copy my details button",
-    "Music for everyone: 12 songs play through YouTube when you download from GitHub",
-    "Home shows one Tools card that opens the Tools page",
-    "Only the owners can add, rename or remove tools",
-    "Pick any color: hex code, color field, hue bar and the colors you used last",
-    "Weapon Creator Update 19: painting is much smoother",
-    "Morph guns now point the right way, with a button to turn one around",
-    "Morph page: the buttons no longer run off the side"
+    "New tool: Weapon Pack Maker. It is out of Weapon Creator now, with pictures of all your guns to tick",
+    "Fixed: making a pack could stop with an error",
+    "Two guns made from the same file can go in one pack now",
+    "New roles: Weapon Tool Kit, Weapon Tool Kit + and Exclusive Tool",
+    "Weapon Creator Update 20: open your saved guns right from the start screen"
   ],
-  "sig": "mHYKtDv+l0OCvk3dnNprfni9GvclLW21iEy3dldQLy3x0C53RbqJKuyMPdakZtQ4QGknyzd5ed6A7FaKUuXZfLW6s9BiQBxh/Oe/xZuyCl4ZOllZKRLpACuFJWFxUIF8Xg4TlXhUiW1P/i5vobtKImBHkk6CM7+DC2Evq13ZqTXKtswDsfcLi2fXPUU2tWTbRsFC0qBPXHCwpV5GSycVPu0oZR812Auon3PZhlNiSAkpVBH9tF4gswgYGmr8jbfKX7YGpVMDY/4SCIel1B0FV6PqZGmYfyBOjbR7LHJkfsoOJ98Y5GcW0Kl/QZclTO8qi+0MZNuHH6LlycMnh/Fdeg=="
+  "sig": "DVmDlmzDaWrJIYC4IPic3tm1mXVaU1QJYxQesaxCpTJE/dzHT3MzlgZ0qX5YApcKVNS9uSorvNVkbaMp/2fnEf2CWcYJU4YDb6tHa686qmuWrWa3Me8unAo8nxbSSJvlVAgHTkKHpOJxPXVFmblKwzlpBLkRmuUHuQrR7PJwY2YVoySTWk/hqCsuWxgVwNA3T8HAnp6SUcnH+p2ScS0tVew+B3ZEiIP73AgXtxp82flMaMfpfg0OfdGJwZ364YixXYt1eXLClQJfUJfuPada5NWDLeB65T1r4t7yvLAD3/cnR4tT5zKv9+kWPyV/dmgG8ptAPegBVYTVfxq9uyA+Bg=="
 }
