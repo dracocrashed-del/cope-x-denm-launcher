@@ -1,18 +1,18 @@
 {
-  "version": "1.13.0",
+  "version": "1.14.0",
   "file": "COPE-X-DENM-Launcher.exe",
-  "sha256": "93a0fb3e866a576523d27fcc301a3a61d4d116d89a944fe17300d0f386087ed1",
+  "sha256": "c39725a187435c259a3a1a0dea1ba4b76193393bfbbbebe26dc73922a3f2afb7",
   "discord": "1587515647733010647",
   "feed": "",
   "notes": [
-    "New tool: Server Doctor. Drop a pack in and it says in plain words what is wrong, and fixes the simple mistakes for you",
-    "Every tool keeps your work now, with older versions, Back to original and Delete",
-    "Weapon Creator Update 21: opens right in the editor, Undo for everything, stats templates, shorter pages and a new Effects page that shows effects on your own gun",
-    "9 new floating pictures, 8 ready-made effect looks, groups, search and favorites",
-    "Share and sell: promo pictures, before to after clips, style codes, and one look on many guns",
-    "Weapon Pack Maker: guns and melees in one pack, add finished guns, save your packs, picture of the whole pack",
-    "Gun Stripper: new look, saved packs, and one click opens a gun in Weapon Creator",
-    "Launcher: log in from Home, Get access button, What’s new, Report a problem, quick tours, and the brightness slider is fixed"
+    "Server Doctor is now File Doctor: it fixes AND optimizes gun packs, with the size before and after. It checks scripts too, and works best with gun packs",
+    "Weapon Pack Maker is now Weapon Pack Creator",
+    "Weapon Creator Update 22: fire, smoke, lightning, muzzle flash, orbs and rings look real now, with a Realistic or Stylized switch",
+    "New effects: slime and lava drip, petals and ash, water, and glowing shell casings, plus the looks Molten, Rose and Ocean",
+    "Click a part of the gun and the effect fits itself to it. The Arrows button moves anything you placed in tiny steps",
+    "Morph: glow, stickers, paint, effects and materials on every gun of the morph, not just the first",
+    "A lag check shows how heavy your effects are for a server",
+    "The whole launcher was scanned, fixed and sped up"
   ],
-  "sig": "Xc9X57hu+U0V0BuBCzi9rQnrVN9ClfjVNIFZhsVSGcrj3jenejozlYT5QEDgi3buDeqnRWQQonFTdUKBt4TRx7cxJnq+m6JTS2Skpq4ESW0QdvSkgU4V36JdRintDhuy/JDnhEQ9C24qkK8cCuIdI8XYJcPdN0EK3kO49TX20vXs2ruyJfkZ6/AjrVCPkRRAagUKI3cADyxtJhrPoxL6DwBMV7cfy23dGqe7fbAokE7FBWn3X+LWBzBDwq0jIEwtUlw+2+/hEO824f7f7vHLdEtvGIEjPZQxXxfY1JM3puDGbueU4buLTif689QgxmuQtvPmoX5H2gIlwIV63lzJYg=="
+  "sig": "Zb/Zbyppz3joOUfyT6tSG+1U/5lsWBpAVNHyRrluKRVYxlJXlVzHhmEZ9KXxsko8eSUa6aniBxtWmXrEYTlvLxjy+bcuwT4U2MjdhWLuyNgx73kb8x+yBrrNyHMhD9OAjTV9NxSd/398co9Lzpn31iq30O3/0RI4bCUlKmqH2VPjT+a183FibtBR9tsw8oIYoCh7oyRIjtd/WzMADs66DUMAQWrqKdRo3kAhX0eglT3iJ6VucKctyBPSJq8oFRwPYGk7m7StmwG2iEZ4OSTiM48DDXgQRmlAvu+EJNvAmCJUQ1C7L/PaTL/KQ5D0IkVjRUE1n6YDgRws/NrhMhVldg=="
 }
