@@ -1,17 +1,19 @@
 {
-  "version": "1.15.0",
+  "version": "1.16.0",
   "file": "COPE-X-DENM-Launcher.exe",
-  "sha256": "5925c42d24baea1d4291f7eb371dd76baf84a805965d4d88abe0421bbec04728",
+  "sha256": "f00b6d0d7e1ac829fecf9a217b174253c86d40f7a36e1f8e119cd01d0146f26a",
   "discord": "1587515647733010647",
   "feed": "",
   "notes": [
-    "A whole new look for all four tools, in the colors and background of your launcher",
-    "Weapon Creator Update 23: your gun is big in the middle with its name behind it, all pages are in one bar at the bottom",
-    "Click any part of the gun and its camo, color, effect, sticker, text and glow open right there",
-    "Gun Stripper: pull the slider to see the gun with its skin and clean at the same time",
-    "Weapon Pack Creator: your pack is a wall of guns. Click a gun and it hangs there, and Undo takes a step back",
-    "File Doctor: the result in big letters, with a picture of a gun from the pack and what was made better",
-    "Everything the tools could do before is still there"
+    "New fire, smoke, water and shot burst that look real, and stronger lightning, embers, petals, energy flow and wind",
+    "Load your own GTA particle files (.ypt) into a gun in Weapon Creator",
+    "Players can type /guneffects low or off, and a server can set the most for everyone",
+    "Color window with hex code everywhere: click the rainbow dot in any tool",
+    "Gun Stripper: click a word or decal and only that goes away, never a piece of the gun. There is a brush for busy camos too",
+    "Gun Stripper: Blank gun page. One button leaves only the model, for one gun or the whole pack",
+    "Gun Stripper: Materials shows a picture of every paint, with Keep, Blank and Remove",
+    "Test checklist in Settings: try things, press Works or Broken, and copy one report",
+    "New themes from COPE X DENM can show up in Settings without an update"
   ],
-  "sig": "oZAWl0HCa86n9GNITvw96jQTPIdb/AJPHS8Azf4VMXNVvbghZXBNOup9/aDbMa/HraODLXNZUUkmBoDKdciKkKJfh8iRj4On11XREGK2gBgpkDIBPnixJSQ4nVvH+KALlEz5I4/QfbHeezm4IVtWU1pJ7/isjZ1p0W/AFAcEoShJgS0YOQ28rqydDHz5lizthqzQWhuJZ2Cf0FbfdcsivqJFYHubMmewJtSNSU6qFjgLR4CbL09ULIY9MFBzDhn7ySzX0XtncIfcyi/flp5VunNKP+EySD7NJMh/V/J0j1JsT8r9jSN6TT3AWAuBlfvuF6aLsycJfYV+4e3UZ2vAPQ=="
+  "sig": "mhfb7flOOvj6QWLCXiMbbBv3AxkPO6kxfXGCxdVdAFUnxfZjndO6HVLu07uthZYiMbYuv0FnBqy6VSVCoJnHa7UiP/o7Eq6g0AtnbNYxLbTptjkDNXRLtxxiOczgSSjC8FVqVjomz4CqJZ1ROhQsf4lvBHEfR3/C/7wbVclWby3wt4EiTL9w149TPISfcGR8A1ro/gn5Dc3R9JguYUVOU5G7VPwpkrCQkPcP1HWOqwQUfilevd/hEbKmKRI31QMqEMVadWDg1nXfBTgzwo4K8lyKar3caXcCLekMseER8enkuzzs8tmPkIAu6cN2QJzXLpqLSP+b2Z0sOPGMNOIwZg=="
 }
