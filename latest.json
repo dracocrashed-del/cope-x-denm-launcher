@@ -1,19 +1,20 @@
 {
-  "version": "1.16.0",
+  "version": "1.17.1",
   "file": "COPE-X-DENM-Launcher.exe",
-  "sha256": "f00b6d0d7e1ac829fecf9a217b174253c86d40f7a36e1f8e119cd01d0146f26a",
+  "sha256": "455a226d8c3d6bea1c673b09605fb0657d7830ca79e104f8a4e09748bab14714",
   "discord": "1587515647733010647",
   "feed": "",
   "notes": [
-    "New fire, smoke, water and shot burst that look real, and stronger lightning, embers, petals, energy flow and wind",
-    "Load your own GTA particle files (.ypt) into a gun in Weapon Creator",
-    "Players can type /guneffects low or off, and a server can set the most for everyone",
-    "Color window with hex code everywhere: click the rainbow dot in any tool",
-    "Gun Stripper: click a word or decal and only that goes away, never a piece of the gun. There is a brush for busy camos too",
-    "Gun Stripper: Blank gun page. One button leaves only the model, for one gun or the whole pack",
-    "Gun Stripper: Materials shows a picture of every paint, with Keep, Blank and Remove",
-    "Test checklist in Settings: try things, press Works or Broken, and copy one report",
-    "New themes from COPE X DENM can show up in Settings without an update"
+    "Fixed: guns with many effects no longer crash the game. Export your guns with effects or a morph again to get the fix",
+    "Effects: a bar shows how much is on the gun, and every effect shows if it is light, medium or heavy",
+    "Weapon Creator: bigger buttons and pictures, and a button that shows all camos or effects at once",
+    "Weapon Creator: Show me how lights up what to press next, and Search finds any camo, effect or setting",
+    "Make the gun, or only the slide, barrel, grip or clip, out of chrome, polymer, metal, plastic or glow",
+    "Click a camo, effect or attachment to put it on, click it again to take it off",
+    "The camo you pick is on the gun right away in the game, and in the inventory picture too",
+    "Aim and keep shooting: the gun no longer stops after one shot while you aim",
+    "The clip stays where you put it on long guns that are held like a pistol",
+    "The spawn name follows the name of your gun, and Export shows it big with Copy and Change"
   ],
-  "sig": "mhfb7flOOvj6QWLCXiMbbBv3AxkPO6kxfXGCxdVdAFUnxfZjndO6HVLu07uthZYiMbYuv0FnBqy6VSVCoJnHa7UiP/o7Eq6g0AtnbNYxLbTptjkDNXRLtxxiOczgSSjC8FVqVjomz4CqJZ1ROhQsf4lvBHEfR3/C/7wbVclWby3wt4EiTL9w149TPISfcGR8A1ro/gn5Dc3R9JguYUVOU5G7VPwpkrCQkPcP1HWOqwQUfilevd/hEbKmKRI31QMqEMVadWDg1nXfBTgzwo4K8lyKar3caXcCLekMseER8enkuzzs8tmPkIAu6cN2QJzXLpqLSP+b2Z0sOPGMNOIwZg=="
+  "sig": "bhvdV+Sl7o6sPEZKDZMjyzpkyvl2gAIQd0p47LwtggtRY+SA8FwT9AbFK25s/SEzHaPZ8ugZHJ0hGiTxRYp2bYwnyNe65VnSblluToKh2O87U3AWQgka24PkaqwbbqAz09yZELv7Klj33QacdmNLV0v+sfJYjl61g0KdvhHiOdnEw5aC8aJcJ0RKd24yuE5Y9cBcXly6MdzxZhe5CH4V86kWWOAngkoH/la9j6+CigNHl7ZpZlGpbVWAGx1gCpWL+HiaOhavSbSSz+8KB0Ca1kl2Tph1s8HmtliNB0cP5TdEKlVh+NS08gCWepFJ80uALVCqaG1pSsE+YokIsWpCNA=="
 }
